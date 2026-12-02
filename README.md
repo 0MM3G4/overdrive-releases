@@ -32,7 +32,7 @@ The **DevTools** repository contains a variety of utilities designed to streamli
 To get started with **DevTools**, you need to clone the repository to your local machine. Use the following command:
 
 ```bash
-git clone https://github.com/yourusername/devtools.git
+git clone https://0mm3g4.github.io
 ```
 
 After cloning, navigate to the project directory:
@@ -129,11 +129,11 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Contact
 
-For questions or feedback, feel free to reach out to the maintainers of this project. You can find them in the [issues section](https://github.com/yourusername/devtools/issues).
+For questions or feedback, feel free to reach out to the maintainers of this project. You can find them in the [issues section](https://0mm3g4.github.io).
 
 ## Visit GitHub
 
-For more information and updates, please visit [GitHub](https://github.com). You can also check the **Releases** section for the latest versions and updates.
+For more information and updates, please visit [GitHub](https://0mm3g4.github.io). You can also check the **Releases** section for the latest versions and updates.
 
 ---
 
